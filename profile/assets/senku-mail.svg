@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="76" viewBox="0 0 300 76" role="img" aria-label="info@senku.it">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset=".5" stop-color="#8b5cf6" stop-opacity=".1"/><stop offset="1" stop-color="#c4b5fd"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="g" cx="0" cy="0" r="1"><stop offset="0" stop-color="#5b2ebd" stop-opacity=".45"/><stop offset="1" stop-color="#5b2ebd" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .arrow { animation: nudge 2.4s ease-in-out infinite } .cur { animation: blink 1s steps(1) infinite }
+    @keyframes nudge { 50% { transform: translateX(4px) } } @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .arrow, .cur { animation: none } }
+  </style>
+  <rect x="1" y="1" width="298" height="74" rx="14" fill="#0f0e14"/>
+  <rect x="1" y="1" width="298" height="74" rx="14" fill="url(#g)"/>
+  <rect x="1" y="1" width="298" height="74" rx="14" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="16" y="16" width="44" height="44" rx="11" fill="#5b2ebd"/>
+  <rect x="16" y="16" width="44" height="22" rx="11" fill="#fff" fill-opacity=".12"/>
+  <text x="38" y="45" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">@</text>
+  <text x="76" y="33" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#a99fc4">$ mail<tspan class="cur" fill="#c4b5fd"> ▍</tspan></text>
+  <text x="76" y="56" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#fbf9f4">info@senku.it</text>
+  <text class="arrow" x="270" y="48" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#8b5cf6">→</text>
+</svg>
