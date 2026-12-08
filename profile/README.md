@@ -5,35 +5,28 @@
   <a href="mailto:info@senku.it"><img src="assets/senku-mail.svg" alt="info@senku.it" /></a>
 </p>
 
-We're a small team of developers in Italy. We build software for clients — and the software we need ourselves.
+<h3 align="center">Small team. Real software. Shipped.</h3>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>📱 Apps</h3>
-      Web and mobile apps, from the first clickable prototype to production.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🌐 Websites</h3>
-      Landing pages and showcase sites for professionals and small businesses. Clear, fast, easy to update.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🛠️ Tools</h3>
-      Dashboards, automations and internal tools. Most start as something we needed.
-    </td>
-  </tr>
-</table>
+<p align="center">We're developers in Italy building apps and websites for clients,<br/>and the tools we need when nothing out there fits.</p>
 
-### How we work
-
-```text
-idea  →  prototype  →  build  →  ship
+```ts
+const senku = {
+  ships:  ["apps", "websites", "internal tools"],
+  for:    ["clients", "ourselves"],
+  stack:  ["Next.js", "React", "TypeScript",
+           "Tailwind", "Supabase", "Vercel"],
+  based:  "Italy 🇮🇹",
+};
 ```
 
-We start from the problem, not the stack. You see something working early, and you get it live, documented and yours.
+**📱 Apps** — from a clickable prototype to something people use every day.<br/>
+**🌐 Websites** — for professionals and small businesses: clear, fast, easy to update.<br/>
+**🛠️ Tools** — dashboards and automations we needed first, then built properly.
 
-### Stack
+### From idea to link
 
-`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Supabase` · `Vercel`
+| 01 · Talk | 02 · Prototype | 03 · Build | 04 · Ship |
+|---|---|---|---|
+| You tell us the problem. We skip the jargon. | Something clickable, early. | Clean code you can keep. | Online, documented, yours. |
 
-<sub>Got a project? Write to <a href="mailto:info@senku.it">info@senku.it</a>.</sub>
+<p align="center"><sub>Have a project in mind? <a href="mailto:info@senku.it">info@senku.it</a> — we reply in Italian or English.</sub></p>
